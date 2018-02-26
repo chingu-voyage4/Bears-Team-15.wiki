@@ -12,7 +12,7 @@ Visual changes:
 New features:
 * By clicking on a Collection thumbnail at Home page User starts a Lesson. 
 * In the Lesson cards are shown one by one. Question first and then an answer. 
-* Cards are shown randomly
+* Cards are shown randomly.
 * All cards are in one lesson.
 * The lesson never ends. 
 
