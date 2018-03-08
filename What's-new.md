@@ -20,6 +20,8 @@ New features:
   * edit cards
   * remove cards
 
+* At Collection Edit page user can't leave some input empty. White-spaces are trimmed.
+
 * At Dashboard user can see all the collections.
 
 * From Dashboard (Home) page user can click "+" and create a new deck.
