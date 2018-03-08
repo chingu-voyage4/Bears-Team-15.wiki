@@ -19,6 +19,7 @@ New features:
   * add new cards
   * edit cards
   * remove cards
+  * quickly move to next input by clicking Enter key
 
 * At Collection Edit page user can't leave some input empty. White-spaces are trimmed.
 
