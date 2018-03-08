@@ -29,6 +29,10 @@ New features:
 * At Collection New page user can create new collection with help of all
 the features from Collection Edit page.
 
+* At Collection New page "save" button should be clicked to save current 
+collection, otherwise it won't be saved. Also there's a "discard" button 
+to go Home without saving collection.
+
 * At Collection page user can click "Cards" navigation tab and go to
 Collection View page where all the cards from this deck are shown in
 alphabetical order. User can click on a card and see an answer.
