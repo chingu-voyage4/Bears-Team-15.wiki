@@ -2,6 +2,36 @@
 
 ### What's new in the latest version?
 
+#### 0.3
+
+Visual changes:
+* Improved design of a card. If you're Firefox user you may encounter
+some troubles with rendering a card. Sorry for that :frowning_face: 
+* Animation on card flip
+
+New features:
+
+* Collections are stored locally in browser
+
+* At Collection Edit page user can:
+  * rename Collection
+  * remove collection
+  * add new cards
+  * edit cards
+  * remove cards
+
+* At Dashboard user can see all the collections.
+
+* From Dashboard (Home) page user can click "+" and create a new deck.
+
+* At Collection New page user can create new collection with help of all
+the features from Collection Edit page.
+
+* At Collection page user can click "Cards" navigation tab and go to
+Collection View page where all the cards from this deck are shown in
+alphabetical order. User can click on a card and see an answer.
+
+
 #### 0.2
 
 Visual changes:
